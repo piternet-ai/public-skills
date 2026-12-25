@@ -1,0 +1,19 @@
+{
+  "name": "piternet-public-skills",
+  "description": "Selección de skills públicas de Claude, enlazadas a su repo original.",
+  "owner": { "name": "Piternet" },
+  "plugins": [
+    {
+      "name": "find-skills",
+      "description": "Busca skills en el catálogo abierto skills.sh.",
+      "homepage": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/skills.git",
+        "path": "skills/find-skills"
+      },
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
